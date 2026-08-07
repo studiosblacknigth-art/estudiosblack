@@ -1,0 +1,6 @@
+{
+  "name": "BLACK",
+  "description": "Una agencia de producción audiovisual creativa y comercial de alto nivel. Estrategia visual y dirección para artistas y marcas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
